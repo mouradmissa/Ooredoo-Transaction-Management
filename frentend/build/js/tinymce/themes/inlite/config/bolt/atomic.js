@@ -1,0 +1,8 @@
+configure({
+  configs: [
+    './prod.js'
+  ]
+});
+
+
+
